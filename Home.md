@@ -36,4 +36,13 @@ La première partie du modèle consiste à représenter le match à un instant f
 ### Actions
 La deuxième partie du modèle concerne les actions qui peuvent transformer l'état du match. Pour chaque action, on doit déterminer comment l'action transforme le modèle et la probabilité que cet action se réalise. Les résultats de cette étape doit être basée uniquement sur les données contenues dans le modèle.
 
+## Controlleur
+C'est la composante la plus importante. C'est elle qui manipule le modèle pour obtenir les résultats qu'on veut. On devrait être capable de simuler une partie complète, explorer des graphes d'actions (analyser les possibilités dans un match) ou l'utiliser pour générer des nouvelles stats.
+
+C'est aussi la composante qui dépend le plus des autres donc on s'y intéressera plus tard.
+
+## Client
+C'est l'application en tant que telle qu'on utiliser. Je pense faire un single page application (SPA). Essentiellement c'est une page web agit comme si c'était une application. On peut donc l'utiliser sur n'importe quel appareil (ordi ou mobile).
+
+Quand on aura des stats et des analyses, il faudra choisir comment présenter chaque élément (graphiques? tableaux? filtres?). Il faudra aussi choisir les opérations qu'on veut permettre à l'utilisateur (voir le data de la base de données? Manipuler le modèle? Analyser un match?).
 
