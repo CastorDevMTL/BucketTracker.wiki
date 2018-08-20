@@ -9,3 +9,10 @@ Le projet va être divisé en 4 composantes majeures:
 * Modèle pour représenter l'état d'un match
 * Controlleur pour manipuler le modèle
 * Client pour présenter l'information à l'utilisateur
+
+# Timeline
+**v0.1 - Première version utilisable**
+* Serveur/client fonctionne (on peut se connecter à la page web)
+* Accès à quelques stats de base
+**v1.0 - Release
+* Va falloir décider des features qu'on veut pour un 1er release et on découpera les étapes après
