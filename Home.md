@@ -1,4 +1,4 @@
-[Présentation de GitHub](https://github.com/CastorDevMTL/BucketTracker/wiki/GitHub)
+# [Présentation de GitHub](https://github.com/CastorDevMTL/BucketTracker/wiki/GitHub)
 
 # Objectifs:
 * Modèliser fidèlement l'état d'un match
