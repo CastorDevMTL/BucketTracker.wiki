@@ -1,3 +1,3 @@
 J'imagine que tu n'es pas familier avec GitHub. Le but premier du site est d'enregistrer toutes les versions de tout les fichiers d'un projet. Ça peut être du code mais ça peut être n'importe quel autre type de fichier. Ça nous permet d'avoir un endroit central pour partager le projet, s'assurer de toujours avoir les fichiers les plus récents, et faire la gestion du projet.
 
-![GitHub Toolbar]( file:///home/groyloranger/Pictures/Exports/19%20August%202018/Screenshot%20from%202018-08-19%2021-08-02.png)
+![GitHub Toolbar](https://imgur.com/a/zsw5equ)
